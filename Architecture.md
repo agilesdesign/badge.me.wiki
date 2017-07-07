@@ -30,6 +30,8 @@
 	Last Name
 	Email Address
 	Date Deleted
+	Date Activated
+	Date Deactivated
 	Has none or many Groups
 	Has an updated by User through Revisions
 	Has an updated at through Revisions
