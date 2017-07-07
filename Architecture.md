@@ -17,9 +17,8 @@
 ### Uploads
 	Has a Type ('App\Models\Photo', 'App\Models\Proof')
 	Has a file in storage, knows file name, calculates directory based on config
-	Relates to one Submission
-		Has a calculated status through the Submission
-		Has a User through the Submission
+	The HasUploads Entity ID
+	The HasUploads Entity type
 	Date Archived
 	Has an updated by User through Revisions
 	Has an updated at through Revisions
