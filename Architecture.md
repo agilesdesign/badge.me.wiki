@@ -1,7 +1,7 @@
 # Overview
 
 # Entities
-
+**Review semantics between "Has a", "should know", "relates to", and ones that don't use qualifiers**
 ### Submissions
 	Has a created by User through Revisions
 	Has a created at through Revisions
